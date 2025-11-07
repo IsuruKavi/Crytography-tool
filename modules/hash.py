@@ -18,5 +18,7 @@ def hash_file(file_path):
             h.update(chunk)
     return h.hexdigest()        
 
+
+
 if __name__=="__main__":
     print("SHA Hash fo file is: ", hash_file(r"./sample.txt"))
